@@ -1,5 +1,6 @@
 ## Hi there 👋
-
+- 🔭 I’m currently working on AI
+- 🌱 I’m currently learning GitHub
 <!--
 **jzha371/jzha371** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
